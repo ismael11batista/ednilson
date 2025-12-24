@@ -6,6 +6,10 @@
 }
 
 /* Tipografia */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Open Sans", sans-serif;
   line-height: 1.6;
@@ -205,6 +209,7 @@ nav a:hover {
   border-radius: 10px;
   object-fit: cover;
   height: 300px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
 /* Serviços */
